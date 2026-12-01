@@ -701,14 +701,16 @@ class ConditionTestHelper {
     }
 
     public StringFilter buildStringConditions(StringFilter filterInstance, String... filterValue)
-        throws IllegalAccessException, InvocationTargetException {
+        throws IllegalAccessException, InvocationTargetException
+    {
         invokeSetter(filterInstance, stringFilterSetters, specified, filterValue);
         invokeSetter(filterInstance, generalFilterSetters, specified, filterValue);
         return filterInstance;
     }
 
     public <X> Filter<X> buildGeneralConditions(Filter<X> filterInstance, @SuppressWarnings("unchecked") X... filterValue)
-        throws IllegalAccessException, InvocationTargetException {
+        throws IllegalAccessException, InvocationTargetException
+    {
         invokeSetter(filterInstance, generalFilterSetters, specified, filterValue);
         return filterInstance;
     }
