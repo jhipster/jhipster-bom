@@ -49,7 +49,7 @@ import org.springframework.mock.env.MockEnvironment;
 import tech.jhipster.test.LogbackRecorder;
 import tech.jhipster.test.LogbackRecorder.Event;
 
-@SuppressWarnings("java:S2925")
+@SuppressWarnings({ "java:S2925", "removal", "java:S5738" }) // uses the deprecated LogbackRecorder until it is removed
 class AsyncSpringLiquibaseTest {
 
     private LiquibaseException exception = new LiquibaseException("Eek");

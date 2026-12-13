@@ -34,7 +34,7 @@ import org.slf4j.Marker;
 import org.slf4j.MarkerFactory;
 import tech.jhipster.test.LogbackRecorder.Event;
 
-@SuppressWarnings("java:S3457")
+@SuppressWarnings({ "java:S3457", "removal", "java:S5738" }) // tests a deprecated class until it is removed
 class LogbackRecorderTest {
 
     private static final String[] TEST_MESSAGES = { "error", "warn", "info", "debug", "trace" };
