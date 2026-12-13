@@ -49,6 +49,7 @@ public class PrefixedSimpleKey implements Serializable {
 
     /** {@inheritDoc} */
     @Override
+    @SuppressWarnings("java:S9362") // hashCodeValue is computed in the constructor from the fields used by equals()
     public final int hashCode() {
         return hashCodeValue;
     }
