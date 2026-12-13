@@ -314,7 +314,7 @@ public class JHipsterMetricsEndpoint {
 
             resultsPerCode.put(COUNT_KEY, count);
             resultsPerCode.put("max", max);
-            resultsPerCode.put("mean", count != 0 ? totalTime / count : 0);
+            resultsPerCode.put("mean", count == 0 ? 0 : totalTime / count);
 
             resultsHttpPerCode.put(code, resultsPerCode);
         });
