@@ -36,6 +36,7 @@ import org.springframework.mock.web.MockHttpServletRequest;
 import org.springframework.mock.web.MockHttpServletResponse;
 import tech.jhipster.config.JHipsterProperties;
 
+@SuppressWarnings({ "removal", "java:S5738" }) // tests a deprecated class until it is removed
 class CachingHttpHeadersFilterTest {
 
     private MockHttpServletRequest request;
