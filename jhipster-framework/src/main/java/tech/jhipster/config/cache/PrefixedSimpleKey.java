@@ -11,7 +11,7 @@ import org.springframework.util.StringUtils;
 public class PrefixedSimpleKey implements Serializable {
 
     private final String prefix;
-    private transient Object[] params;
+    private final transient Object[] params;
     private final String methodName;
     private int hashCodeValue;
 

@@ -520,7 +520,7 @@ public class JHipsterProperties {
 
             private boolean useBinaryProtocol = JHipsterDefaults.Cache.Memcached.useBinaryProtocol;
 
-            private Authentication authentication = new Authentication();
+            private final Authentication authentication = new Authentication();
 
             public boolean isEnabled() {
                 return enabled;
@@ -846,7 +846,7 @@ public class JHipsterProperties {
 
         public static class OAuth2 {
 
-            private List<String> audience = new ArrayList<>();
+            private final List<String> audience = new ArrayList<>();
 
             public List<String> getAudience() {
                 return Collections.unmodifiableList(audience);
