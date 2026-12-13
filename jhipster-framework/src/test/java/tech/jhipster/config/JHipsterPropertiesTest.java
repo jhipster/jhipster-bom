@@ -657,7 +657,7 @@ class JHipsterPropertiesTest {
         server.setUrl("url");
         server.setDescription("description");
 
-        JHipsterProperties.ApiDocs.Server[] val = new JHipsterProperties.ApiDocs.Server[] { server };
+        JHipsterProperties.ApiDocs.Server[] val = { server };
 
         obj.setServers(val);
         assertThat(obj.getServers()).hasSize(1);
