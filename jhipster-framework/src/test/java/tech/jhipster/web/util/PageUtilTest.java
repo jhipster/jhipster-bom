@@ -10,6 +10,7 @@ import org.junit.jupiter.api.Test;
 import org.springframework.data.domain.Page;
 import org.springframework.data.domain.PageRequest;
 
+@SuppressWarnings({ "removal", "java:S5738" }) // tests a deprecated class until it is removed
 class PageUtilTest {
 
     private static final int PAGE_SIZE = 20;
