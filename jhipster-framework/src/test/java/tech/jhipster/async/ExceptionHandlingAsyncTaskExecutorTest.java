@@ -39,6 +39,7 @@ import org.springframework.core.task.SimpleAsyncTaskExecutor;
 import tech.jhipster.test.LogbackRecorder;
 import tech.jhipster.test.LogbackRecorder.Event;
 
+@SuppressWarnings({ "removal", "java:S5738" }) // uses the deprecated LogbackRecorder until it is removed
 class ExceptionHandlingAsyncTaskExecutorTest {
 
     private static final RuntimeException exception = new RuntimeException("Eek");
