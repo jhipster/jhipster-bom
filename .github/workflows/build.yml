@@ -40,7 +40,7 @@ jobs:
         with:
           node-version: 24
       - uses: actions/checkout@v7
-      - run: npm install --ignore-scripts
+      - run: npm ci --ignore-scripts
       - run: npm test
       - name: Set up JDK 17
         uses: actions/setup-java@v6
