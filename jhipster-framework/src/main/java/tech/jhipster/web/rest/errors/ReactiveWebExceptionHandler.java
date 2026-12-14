@@ -20,7 +20,7 @@
 package tech.jhipster.web.rest.errors;
 
 import org.springframework.core.io.buffer.DataBuffer;
-import org.springframework.core.io.buffer.DataBufferUtils;
+import org.springframework.core.io.buffer.DataBuffers;
 import org.springframework.http.ResponseEntity;
 import org.springframework.http.server.reactive.ServerHttpResponse;
 import org.springframework.web.server.ResponseStatusException;
@@ -66,7 +66,7 @@ public class ReactiveWebExceptionHandler implements org.springframework.web.serv
         response.getHeaders().addAll(entity.getHeaders());
         try {
             final DataBuffer buffer = response.bufferFactory().wrap(mapper.writeValueAsBytes(entity.getBody()));
-            return response.writeWith(Mono.just(buffer)).doOnError(error -> DataBufferUtils.release(buffer));
+            return response.writeWith(Mono.just(buffer)).doOnError(error -> DataBuffers.release(buffer));
         } catch (final JacksonException ex) {
             return Mono.error(ex);
         }
