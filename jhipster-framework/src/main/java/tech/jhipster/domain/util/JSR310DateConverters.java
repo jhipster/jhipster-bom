@@ -26,7 +26,7 @@ import org.springframework.core.convert.converter.Converter;
 /**
  * <p>JSR310DateConverters class.</p>
  */
-@SuppressWarnings({ "java:S6548" })
+@SuppressWarnings({ "java:S6548", "java:S2143" })
 public final class JSR310DateConverters {
 
     private JSR310DateConverters() {}
