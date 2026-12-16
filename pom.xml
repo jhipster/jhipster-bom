@@ -69,7 +69,7 @@
         <maven-surefire-plugin.version>3.7.0</maven-surefire-plugin.version>
         <properties-maven-plugin.version>1.5.0</properties-maven-plugin.version>
         <sonar-maven-plugin.version>5.9.0.7382</sonar-maven-plugin.version>
-        <springdoc.version>3.2.1</springdoc.version>
+        <springdoc.version>3.3.0</springdoc.version>
         <versions-maven-plugin.version>2.26.0</versions-maven-plugin.version>
         <!-- Sonar issue exclusions must be declared at project level, modules are ignored -->
         <!-- java:S2143 is reported at file level, so @SuppressWarnings cannot hide it: JSR310DateConverters converts to and from java.util.Date by design -->
